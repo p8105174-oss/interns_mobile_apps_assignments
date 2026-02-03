@@ -1,0 +1,37 @@
+{
+  "currentLessonId": 4,
+  "lessons": [
+    {
+      "id": 3,
+      "title": "Principles of Design",
+      "module": "Module 1: Visual Foundations",
+      "duration": "08:20",
+      "status": "completed",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ODpB9-MCa5s"
+    },
+    {
+      "id": 4,
+      "title": "Introduction to Typography",
+      "module": "Module 1: Visual Foundations",
+      "duration": "12:45",
+      "status": "playing",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ODpB9-MCa5s"
+    },
+    {
+      "id": 5,
+      "title": "Understanding Hierarchy",
+      "module": "Module 1: Visual Foundations",
+      "duration": "10:15",
+      "status": "next",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ODpB9-MCa5s"
+    },
+    {
+      "id": 6,
+      "title": "Color Psychology",
+      "module": "Module 1: Visual Foundations",
+      "duration": "15:30",
+      "status": "locked",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ODpB9-MCa5s"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "queryHint": "UI/UX Design",
+  "resultsCount": 248,
+  "filters": [
+    "All",
+    "UI/UX",
+    "Python",
+    "Marketing"
+  ],
+  "featuredCourse": {
+    "image": "assets/images/uiux.jpg",
+    "title": "Complete UI/UX Design Masterclass 2024",
+    "author": "Alexandria Smith",
+    "authorRole": "Senior Product Designer"
+  },
+  "courses": [
+    {
+      "title": "Advanced Prototyping in Figma",
+      "author": "John Doe",
+      "hours": "6 hours",
+      "price": 49.99,
+      "image": "assets/images/figma.jpg",
+      "isFree": false
+    },
+    {
+      "title": "Visual Design Systems",
+      "author": "Sarah Jenkins",
+      "hours": "12 hours",
+      "price": 64.99,
+      "image": "assets/images/design.jpg",
+      "isFree": false
+    },
+    {
+      "title": "Intro to Design Thinking",
+      "author": "Mark Thompson",
+      "hours": "2 hours",
+      "price": 0,
+      "image": "assets/images/thinking.jpg",
+      "isFree": true
+    }
+  ]
+}
